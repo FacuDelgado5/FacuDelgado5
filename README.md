@@ -31,7 +31,7 @@ Languages:
 Other:
 - HTML
 - CSS
-- Git (basic)
+- Git 
 
 ---
 
