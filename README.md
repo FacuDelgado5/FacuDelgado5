@@ -1,65 +1,29 @@
 # Facundo Delgado
 
-Systems Engineering Student | Interested in AI & Intelligent Systems
+**Software Engineering Student · ORT University**
 
----
+Currently in my 4th semester, with a strong foundation in software development and a growing interest in Artificial Intelligence. I enjoy learning new technologies and applying them through practical projects.
 
-## About Me
+### Technologies
 
-I'm a Systems Engineering student focused on strengthening my programming foundations and expanding my knowledge in Artificial Intelligence.
-I completed an intensive course in AI fundamentals and I'm currently working on improving my problem-solving skills and building small projects to apply what I learn.
-My goal is to innovate and create intelligent solutions based on AI.
+**Programming**
+<p><img src="https://skillicons.dev/icons?i=java,js,python,cpp" /></p>
 
----
+**Tools & Databases**
+<p><img src="https://skillicons.dev/icons?i=mysql,git,github" /></p>
 
-## Current Focus
+### Education
 
-- Improving programming fundamentals
-- Strengthening logical thinking and algorithms
-- Learning how AI systems work
-- Building small but meaningful projects
+**ORT University** · Software Engineering  
+2025 – 2030
 
----
+### Languages
 
-## Technical Skills
+Spanish · Native  
+English · Cambridge First Certificate (B2)
 
-Languages:
-- Java
-- Python
-- JavaScript
+### Contact
 
-Other:
-- HTML
-- CSS
-- Git 
+<a href="https://www.linkedin.com/in/facundo-delgado-17a7a3388"><img src="https://skillicons.dev/icons?i=linkedin" height="20" /> LinkedIn</a>
 
----
-
-## Goals
-
-- Continuously improve my technical knowledge
-- Develop real-world AI-based solutions
-- Grow as a software engineer
-- Build projects that create impact
-
----
-
-## Connect
-
-LinkedIn: www.linkedin.com/in/facundo-delgado-17a7a3388
-
-
-<!--
-**FacuDelgado5/FacuDelgado5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="mailto:delgadof640@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="20" /> Email</a>
